@@ -1,0 +1,11 @@
+class Solution {
+    public boolean containsDuplicate(int[] nums) {
+        HashSet<Integer> haveseen = new HashSet<>();
+        for(int num: nums){
+            if (!haveseen.add(num)){
+                return true;
+            }
+        }
+        return false;
+    }
+}
